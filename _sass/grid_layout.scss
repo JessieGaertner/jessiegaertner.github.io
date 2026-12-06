@@ -10,7 +10,7 @@
 }
 
 article.archive__item {
-    height: 17em;
+    min-height: 17em;
 }
 }
 
@@ -41,4 +41,28 @@ article.archive__item {
         max-width: 120%;
         height: 120%
     }
+}
+
+/* Cards grow to fit their text, and cards in the same row share one height */
+.entries-grid {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.entries-grid .grid__item {
+    display: flex;
+}
+
+.entries-grid .grid__item .archive__item {
+    width: 100%;
+    height: auto;
+    overflow: hidden;
+}
+
+/* Keep long summaries to a few lines */
+.entries-grid .archive__item-excerpt {
+    display: -webkit-box;
+    -webkit-line-clamp: 5;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
 }

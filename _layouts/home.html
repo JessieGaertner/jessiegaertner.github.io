@@ -13,7 +13,9 @@ layout: archive
 <div class="entries-{{ entries_layout }}">
   {% for post in site.posts %}
     {% if post.highlight_home and post.categories contains "portfolio" %}
-      {% include archive-single.html type=entries_layout %}
+      {% unless post.categories contains "articles" %}
+        {% include archive-single.html type=entries_layout %}
+      {% endunless %}
     {% endif %}
   {% endfor %}
 </div>

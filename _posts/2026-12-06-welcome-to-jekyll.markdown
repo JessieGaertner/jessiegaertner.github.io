@@ -2,8 +2,8 @@
 layout: posts
 title: "Welcome to Jekyll!"
 date: 2026-12-06 04:00:43 +0000
-categories: portfolio
-tags: Python
+categories: [portfolio, python]
+tags: [Projects]
 description: This is a test article
 header:
   overlay_image: https://images.unsplash.com/photo-1527489377706-5bf97e608852?q=80&w=1918&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D
