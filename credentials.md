@@ -21,6 +21,11 @@ author_profile: true
 {% endfor %}
 </div>
 
+<p class="cert-more">
+  See my full list of certifications on
+  <a href="https://www.linkedin.com/in/jessie-gaertner-292a3210a/details/certifications/" target="_blank" rel="noopener">LinkedIn ↗</a>
+</p>
+
 <style>
 .cert-grid {
   display: grid;
@@ -73,4 +78,15 @@ author_profile: true
   text-decoration: none !important;
 }
 .cert-card__btn:hover { background: #ffe066; }
+
+.cert-more {
+  font-size: 0.85rem;
+  color: #5a6470;
+  margin-top: 0.5rem;
+}
+.cert-more a {
+  color: #1b3a5c;
+  font-weight: 700;
+}
+
 </style>

@@ -1,6 +1,7 @@
 ---
-title: Skills
+title: "Skills"
 layout: archive
+permalink: /skills/
 author: Jessie Gaertner
 author_profile: true
 ---
