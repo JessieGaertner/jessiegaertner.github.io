@@ -8,11 +8,11 @@ layout: archive
 
 {% assign entries_layout = page.entries_layout | default: 'grid' %}
 
-<h3 class="archive__subtitle">My Favorite Work</h3>
+<h3 class="archive__subtitle">My Favorite Projects</h3>
 
 <div class="entries-{{ entries_layout }}">
   {% for post in site.posts %}
-    {% if post.highlight_home and post.categories contains "work" %}
+    {% if post.highlight_home and post.categories contains "portfolio" %}
       {% include archive-single.html type=entries_layout %}
     {% endif %}
   {% endfor %}

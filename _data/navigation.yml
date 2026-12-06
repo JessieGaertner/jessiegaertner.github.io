@@ -4,11 +4,10 @@ main:
   url: /
 - title: About Me
   url: about
-- title: Skills
-  url: skills
-- title: Portfolio
-  url: portfolio
 - title: Credentials
   url: credentials
-- title: Contact
-  url: contact
+- title: Portfolio
+  url: portfolio
+- title: Skills
+  url: skills
+

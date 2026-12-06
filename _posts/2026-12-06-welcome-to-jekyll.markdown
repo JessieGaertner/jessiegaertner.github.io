@@ -1,9 +1,15 @@
 ---
-layout: post
-title:  "Welcome to Jekyll!"
-date:   2026-12-06 04:00:43 +0000
-categories: work
-highlight_home: true
+layout: posts
+title: "Welcome to Jekyll!"
+date: 2026-12-06 04:00:43 +0000
+categories: portfolio
+tags: Python
+description: This is a test article
+header:
+  overlay_image: https://images.unsplash.com/photo-1527489377706-5bf97e608852?q=80&w=1918&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D
+  teaser: https://images.unsplash.com/photo-1527489377706-5bf97e608852?q=80&w=1918&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D
+  caption: "Photo credit: [Unsplash: Hendrik Cornelissen] (https://unsplash.com/@the_bracketeer)"
+
 ---
 You’ll find this post in your `_posts` directory. Go ahead and edit it and re-build the site to see your changes. You can rebuild the site in many different ways, but the most common way is to run `jekyll serve`, which launches a web server and auto-regenerates your site when a file is updated.
 

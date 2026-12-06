@@ -3,4 +3,18 @@
 # To modify the layout, see https://jekyllrb.com/docs/themes/#overriding-theme-defaults
 
 layout: home
+author: Jessie Gaertner
+author_profile: true
 ---
+## Welcome to My Page!
+
+I'm Jessie Gaertner, a Voice Systems Engineer at Mohegan
+Sun and a Computer Information Systems student at Post
+University. I specialize in enterprise telecommunications, VoIP and networking.
+
+### Explore My Website
+
+- [About Me](/about/) — My professional journey and career goals.
+- [Portfolio](/portfolio/) — Projects, documentation, and academic work.
+- [Skills](/skills/) — Technical and interpersonal expertise.
+- [Credentials](/credentials/) — Certifications and education.

@@ -1,0 +1,11 @@
+Jessie Gaertner:
+  name        : "Jessie Gaertner"
+  bio         : "Let's collaborate! Reach out via the links below"
+  avatar      : "/assets/images/jessiegaertner.jpeg/400"
+  links:
+    - label: "Email"
+      icon: "fas fa-fw fa-envelope-square"
+      url: "jessiegaertner@yahoo.com"
+    - label: "Website"
+      icon: "fas fa-fw fa-link"
+      url: "https://www.linkedin.com/in/jessie-gaertner-292a3210a/"

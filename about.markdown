@@ -1,7 +1,9 @@
 ---
 layout: archive
-title: About
+title: 
 permalink: /about/
+author: Jessie Gaertner
+author_profile: true
 ---
 
 # Hello! I'm Jessie Gaertner

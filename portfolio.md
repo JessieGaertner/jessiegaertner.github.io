@@ -1,4 +1,7 @@
 ---
+layout: categories_portfolio
 title: Portfolio
-layout: archive
+permalink: /portfolio/
+author: Jessie Gaertner
+author_profile: true
 ---
