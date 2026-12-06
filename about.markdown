@@ -4,7 +4,7 @@ title: About
 permalink: /about/
 ---
 
-# Hello, I'm Jessie Gaertner, a Voice Systems Engineer with a passion for technology, innovation, and continuous learning.
+# Hello! I'm Jessie Gaertner
 
 My IT career has been defined by curiosity, persistence, and an interest in solving problems. Over the course of my career, I have gained experience in enterprise voice systems, telecommunications, network, migration, automation, and troubleshooting technologies.
 

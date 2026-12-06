@@ -1,0 +1,51 @@
+technical:
+  - title: Enterprise Voice and Unified Communications
+    level: Advanced
+  - title: Cisco CUCM, Unity, and UCCX
+    level: Advanced
+  - title: Cisco CUBE and Voice Gateways
+    level: Advanced
+  - title: VoIP and SIP Trunking
+    level: Proficient
+  - title: Cisco Webex and Control Hub
+    level: Profecient
+  - title: Telecommunications Infrastructure
+    level: Advanced
+  - title: Call Routing and Dial Plan Management
+    level: Advanced
+  - title: Emergency Communications (E911)
+    level: Proficient
+  - title: Systems Integration and Migration
+    level: Advanced
+  - title: Infrastructure Troubleshooting
+    level: Advanced
+  - title: Network Routing and Switching
+    level: Intermediate
+  - title: Network Security and Cybersecurity
+    level: Intermediate
+  - title: Python Scripting and Automation
+    level: Foundational
+  - title: Virtualization and Server Administration
+    level: Intermediate
+
+soft:
+  - title: Technical Writing and Documentation
+    level: Advanced
+  - title: Analytical and Critical Thinking
+    level: Advanced
+  - title: Problem-Solving
+    level: Advanced
+  - title: Professional Communication
+    level: Advanced
+  - title: Cross-Functional Collaboration
+    level: Advanced
+  - title: Adaptability
+    level: Advanced
+  - title: Vendor Management
+    level: Advanced
+  - title: Leadership and Team Motivation
+    level: Intermediate
+  - title: Project Management
+    level: Intermediate
+  - title: Strategic Planning
+    level: Intermediate

@@ -1,0 +1,29 @@
+---
+layout: archive
+---
+
+{%- assign locale = page.locale | default: layout.locale | default: site.locale %}
+
+{{ content }}
+
+{% assign entries_layout = page.entries_layout | default: 'grid' %}
+
+<h3 class="archive__subtitle">My Favorite Work</h3>
+
+<div class="entries-{{ entries_layout }}">
+  {% for post in site.posts %}
+    {% if post.highlight_home and post.categories contains "work" %}
+      {% include archive-single.html type=entries_layout %}
+    {% endif %}
+  {% endfor %}
+</div>
+
+<h3 class="archive__subtitle">My Favorite Articles</h3>
+
+<div class="entries-{{ entries_layout }}">
+  {% for post in site.posts %}
+    {% if post.highlight_home and post.categories contains "articles" %}
+      {% include archive-single.html type=entries_layout %}
+    {% endif %}
+  {% endfor %}
+</div>
