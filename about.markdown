@@ -1,12 +1,10 @@
 ---
 layout: archive
-title: 
+title: Hello! I'm Jessie Gaertner
 permalink: /about/
 author: Jessie Gaertner
 author_profile: true
 ---
-
-# Hello! I'm Jessie Gaertner
 
 My IT career has been defined by curiosity, persistence, and an interest in solving problems. Over the course of my career, I have gained experience in enterprise voice systems, telecommunications, network, migration, automation, and troubleshooting technologies.
 

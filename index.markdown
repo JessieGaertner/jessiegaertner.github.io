@@ -3,10 +3,10 @@
 # To modify the layout, see https://jekyllrb.com/docs/themes/#overriding-theme-defaults
 
 layout: home
+title: Welcome to My Page!
 author: Jessie Gaertner
 author_profile: true
 ---
-## Welcome to My Page!
 
 I'm Jessie Gaertner, a Voice Systems Engineer at Mohegan
 Sun and a Computer Information Systems student at Post
