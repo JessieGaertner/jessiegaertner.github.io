@@ -1,7 +1,7 @@
 Jessie Gaertner:
   name        : "Jessie Gaertner"
   bio         : "Let's collaborate! Reach out via the links below"
-  avatar      : "/assets/images/jessiegaertner.jpeg/400"
+  avatar      : "/assets/images/jessiegaertner.jpeg"
   links:
     - label: "Email"
       icon: "fas fa-fw fa-envelope-square"
