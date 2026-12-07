@@ -3,7 +3,7 @@ layout: single
 title: "Hogwarts House Sorter"
 excerpt: "A Python command-line Sorting Ceremony: scenario questions, house points, tie-breakers and automated tests."
 date: 2026-07-26
-categories: [portfolio, pyton]
+categories: [portfolio, python]
 tags: [Projects]
 highlight_home: true
 author: Jessie Gaertner

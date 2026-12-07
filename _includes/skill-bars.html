@@ -1,0 +1,19 @@
+{%- comment -%} Usage: {% include skill-bars.html skills=site.data.skills.technical %} {%- endcomment -%}
+{%- assign levels = "Advanced,Proficient,Intermediate,Foundational" | split: "," -%}
+<ul class="skill-list">
+{%- for level in levels -%}
+  {%- assign group = include.skills | where: "level", level | sort: "title" -%}
+  {%- for skill in group -%}
+  {%- case level -%}
+    {%- when "Advanced" -%}{%- assign pct = 100 -%}
+    {%- when "Proficient" -%}{%- assign pct = 75 -%}
+    {%- when "Intermediate" -%}{%- assign pct = 50 -%}
+    {%- else -%}{%- assign pct = 25 -%}
+  {%- endcase -%}
+  <li class="skill">
+    <div class="skill__head"><span class="skill__name">{{ skill.title }}</span><span class="skill__level skill__level--{{ level | downcase }}">{{ level }}</span></div>
+    <div class="skill__track" role="img" aria-label="{{ skill.title }}: {{ level }}"><div class="skill__fill" style="width: {{ pct }}%"></div></div>
+  </li>
+  {%- endfor -%}
+{%- endfor -%}
+</ul>

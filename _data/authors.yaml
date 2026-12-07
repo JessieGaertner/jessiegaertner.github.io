@@ -1,11 +1,14 @@
 Jessie Gaertner:
   name        : "Jessie Gaertner"
-  bio         : "Let's collaborate! Reach out via the links below"
+  bio         : "Voice Systems Engineer specializing in enterprise telecom, VoIP and networking. Let's collaborate!"
   avatar      : "/assets/images/jessiegaertner.jpeg"
   links:
     - label: "Email"
       icon: "fas fa-fw fa-envelope-square"
-      url: "jessiegaertner@yahoo.com"
-    - label: "Website"
-      icon: "fas fa-fw fa-link"
+      url: "mailto:jessiegaertner@yahoo.com"
+    - label: "LinkedIn"
+      icon: "fab fa-fw fa-linkedin"
       url: "https://www.linkedin.com/in/jessie-gaertner-292a3210a/"
+    - label: "GitHub"
+      icon: "fab fa-fw fa-github"
+      url: "https://github.com/jessiegaertner"
