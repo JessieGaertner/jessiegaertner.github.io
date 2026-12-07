@@ -19,15 +19,58 @@
 # in the templates via {{ site.myvariable }}.
 
 title: Jessie Gaertner
-email: your-email@example.com
+title_separator: "|"
+subtitle: "Voice Systems Engineer · VoIP & Networking"
+name: Jessie Gaertner
+email: jessiegaertner@yahoo.com
 description: >- # this means to ignore newlines until "baseurl:"
-  Write an awesome description for your new site here. You can edit this
-  line in _config.yml. It will appear in your document head meta (for
-  Google search results) and in your feed.xml site description.
+  Portfolio of Jessie Gaertner, a Voice Systems Engineer specializing in
+  enterprise telecommunications, VoIP and networking. Projects, technical
+  writing, skills and certifications.
 baseurl: "" # the subpath of your site, e.g. /blog
-url: "https://jessiegaertner.github.io/" # the base hostname & protocol for your site, e.g. http://example.com
-github_username:  jessiegaertner
+url: "https://jessiegaertner.github.io" # no trailing slash, or links get a double "//"
+github_username: jessiegaertner
+repository: "jessiegaertner/jessiegaertner.github.io"
+locale: en-US
 search: true
+og_image: /assets/images/jessiegaertner.jpeg
+
+# Used for search engines and link previews (LinkedIn, Slack, etc.)
+social:
+  type: Person
+  name: Jessie Gaertner
+  links:
+    - "https://www.linkedin.com/in/jessie-gaertner-292a3210a/"
+    - "https://github.com/jessiegaertner"
+
+# Site-wide author (sidebar fallback)
+author:
+  name: "Jessie Gaertner"
+  avatar: "/assets/images/jessiegaertner.jpeg"
+  bio: "Voice Systems Engineer · CIS student at Post University"
+
+footer:
+  links:
+    - label: "LinkedIn"
+      icon: "fab fa-fw fa-linkedin"
+      url: "https://www.linkedin.com/in/jessie-gaertner-292a3210a/"
+    - label: "GitHub"
+      icon: "fab fa-fw fa-github"
+      url: "https://github.com/jessiegaertner"
+
+# Defaults so every post gets the same look without repeating front matter
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: single
+      author: Jessie Gaertner
+      author_profile: true
+      read_time: true
+      share: true
+      related: true
+      show_date: true
 
 # Build settings
 remote_theme: "mmistakes/minimal-mistakes@4.24.0"

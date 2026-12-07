@@ -1,13 +1,12 @@
-# main links
+# main links (leading slash so they work from any page)
 main:
 - title: Home
   url: /
 - title: About Me
-  url: about
+  url: /about/
 - title: Credentials
-  url: credentials
+  url: /credentials/
 - title: Portfolio
-  url: portfolio
+  url: /portfolio/
 - title: Skills
-  url: skills
-
+  url: /skills/

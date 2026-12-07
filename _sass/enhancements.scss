@@ -1,0 +1,94 @@
+/* ---------- Home hero ---------- */
+.page__hero--overlay {
+  background-image: linear-gradient(120deg, #103966 0%, #00a8db 100%);
+}
+.layout--home .page__hero--overlay .wrapper {
+  background-color: transparent;
+}
+.page__hero--overlay .page__title {
+  color: #fff;
+}
+.page__hero--overlay .btn--light-outline:hover {
+  background-color: #f9d423;
+  border-color: #f9d423;
+  color: #103966;
+}
+
+/* ---------- Focus cards (home) ---------- */
+.focus-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+  margin: 1.5rem 0 2rem;
+}
+.focus-card {
+  padding: 1rem 1.1rem;
+  background: #fff;
+  border: 1px solid #e6e9ee;
+  border-top: 4px solid #00a8db;
+  border-radius: 8px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.05);
+
+  i {
+    font-size: 1.4rem;
+    color: #00a8db;
+  }
+  h4 {
+    margin: 0.5rem 0 0.35rem;
+    font-family: "Rubik", sans-serif;
+    color: #103966;
+  }
+  p {
+    margin: 0;
+    font-size: 0.8rem;
+    color: #3d4550;
+  }
+}
+
+/* ---------- Skill bars ---------- */
+.skill-list {
+  list-style: none;
+  margin: 0.75rem 0 2rem;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 0.9rem 1.5rem;
+}
+.skill {
+  margin: 0;
+}
+.skill__head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.5rem;
+  font-size: 0.8rem;
+}
+.skill__name {
+  font-weight: 600;
+  color: #103966;
+}
+.skill__level {
+  font-size: 0.7rem;
+  color: #5a6470;
+  white-space: nowrap;
+}
+.skill__track {
+  height: 8px;
+  margin-top: 0.3rem;
+  background: #e2f8ff;
+  border-radius: 4px;
+  overflow: hidden;
+}
+.skill__fill {
+  height: 100%;
+  background: linear-gradient(90deg, #00a8db, #103966);
+  border-radius: 4px;
+}
+
+/* ---------- Accessibility ---------- */
+a:focus-visible,
+.btn:focus-visible {
+  outline: 3px solid #f9d423;
+  outline-offset: 2px;
+}
