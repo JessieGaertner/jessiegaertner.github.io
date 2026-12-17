@@ -6,6 +6,7 @@ date: 2026-07-26
 categories: [portfolio, python]
 tags: [Projects]
 highlight_home: true
+read_time: true
 author: Jessie Gaertner
 author_profile: true
 toc: true

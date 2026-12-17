@@ -1,68 +1,69 @@
-.archive__item {
-    /* position: relative; */
-    padding: 0.5em;
-    border: thin solid #ccc;
-}
-
-@media only screen and (min-width: 900px) {
-.work .grid__item .archive__item {
-    min-height: 13em;
-}
-
-article.archive__item {
-    min-height: 17em;
-}
-}
-
-@media only screen and (max-width: 900px) {
-    .archive__item-teaser img {
-        height: auto !important;
-        width: 100% !important;
-        position: absolute;
-        top: -50%;
-    }
-}
-@media (min-width: 48em) {
-    .grid__item .archive__item .archive__item-excerpt {
-        font-size: 0.6em;
-    }
-}
-
-.grid__item .archive__item-title {
-    font-size: 0.9em;
-}
-
-.archive__item-teaser {
-    border: thin solid #ccc;
-    height: 95px;
-
-    img {
-        width: 120%;
-        max-width: 120%;
-        height: 120%
-    }
-}
-
-/* Cards grow to fit their text, and cards in the same row share one height */
+/* ---------- Post cards (home + portfolio) ---------- */
 .entries-grid {
-    display: flex;
-    flex-wrap: wrap;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+  gap: 1.25rem;
+  margin-bottom: 1.5rem;
 }
 
 .entries-grid .grid__item {
-    display: flex;
+  float: none;
+  width: auto;
+  margin: 0;
+  display: flex;
 }
 
 .entries-grid .grid__item .archive__item {
-    width: 100%;
-    height: auto;
-    overflow: hidden;
+  width: 100%;
+  padding: 0;
+  background: #fff;
+  border: 1px solid #e6e9ee;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.05);
+  transition: transform 0.15s, box-shadow 0.15s;
+
+  &:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 16px rgba(16, 57, 102, 0.12);
+  }
 }
 
-/* Keep long summaries to a few lines */
+.entries-grid .archive__item-teaser {
+  height: 130px;
+  margin: 0;
+  border: 0;
+  border-radius: 0;
+
+  img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+}
+
+.entries-grid .archive__item-title {
+  margin: 0.75rem 0.9rem 0.25rem;
+  font-size: 1rem;
+  line-height: 1.3;
+}
+
+.entries-grid .page__meta {
+  margin: 0 0.9rem;
+}
+
 .entries-grid .archive__item-excerpt {
-    display: -webkit-box;
-    -webkit-line-clamp: 5;
-    -webkit-box-orient: vertical;
-    overflow: hidden;
+  margin: 0.4rem 0.9rem 0.9rem;
+  font-size: 0.78rem;
+  line-height: 1.45;
+  color: #3d4550;
+  display: -webkit-box;
+  -webkit-line-clamp: 4;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* List view (search results etc.) keeps the theme default */
+.archive__item {
+  padding: 0.5em;
 }

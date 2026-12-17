@@ -35,10 +35,3 @@ others can use it.
     <p>Python scripting, plus clear guides, reports and proposals for technical and non-technical readers.</p>
   </div>
 </div>
-
-### Explore My Website
-
-- [About Me](/about/) — My professional journey and career goals.
-- [Portfolio](/portfolio/) — Projects, documentation, and academic work.
-- [Skills](/skills/) — Technical and interpersonal expertise.
-- [Credentials](/credentials/) — Certifications and education.
