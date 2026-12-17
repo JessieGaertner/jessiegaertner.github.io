@@ -92,3 +92,22 @@ a:focus-visible,
   outline: 3px solid #f9d423;
   outline-offset: 2px;
 }
+
+/* ---------- Use the full width ----------
+   The theme keeps an empty column on the right for a table of contents.
+   Only pages that actually have one (the Hogwarts post) keep that space. */
+@media (min-width: 1024px) {
+  .archive,
+  .page:not(:has(.sidebar__right)) {
+    padding-right: 0;
+  }
+  .archive .grid__wrapper {
+    margin-right: 0;
+  }
+  /* Keep long paragraphs at a comfortable reading width */
+  .page:not(:has(.sidebar__right)) .page__content,
+  .archive > p,
+  .archive > ul {
+    max-width: 46rem;
+  }
+}
