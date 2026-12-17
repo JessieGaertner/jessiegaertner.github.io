@@ -28,8 +28,3 @@ A reflection on the usability test of the File History guide: how a test user co
 
 [Open PDF]({{ "/assets/documents/technical-writing/Creating-and-Refining-Technical-Instructions-Reflection.pdf" | relative_url }}){: .btn .btn--primary target="_blank" rel="noopener"}
 [Download Word file]({{ "/assets/documents/technical-writing/Creating-and-Refining-Technical-Instructions-Reflection.docx" | relative_url }}){: .btn .btn--inverse download=""}
-
-<div class="doc-pages" style="margin-top:2em;">
-<img src="{{ '/assets/images/technical-writing/technical-instructions-reflection/page-01.jpg' | relative_url }}" alt="Creating and Refining Technical Instructions: Reflection, page 1 of 2" loading="lazy" style="display:block;width:100%;height:auto;margin:0 0 1.5em;background:#fff;border:1px solid #e3e7ef;border-radius:4px;box-shadow:0 2px 10px rgba(22,33,58,.10);">
-<img src="{{ '/assets/images/technical-writing/technical-instructions-reflection/page-02.jpg' | relative_url }}" alt="Creating and Refining Technical Instructions: Reflection, page 2 of 2" loading="lazy" style="display:block;width:100%;height:auto;margin:0 0 1.5em;background:#fff;border:1px solid #e3e7ef;border-radius:4px;box-shadow:0 2px 10px rgba(22,33,58,.10);">
-</div>
