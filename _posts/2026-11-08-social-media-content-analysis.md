@@ -26,11 +26,3 @@ An analysis of how Microsoft communicates through LinkedIn, Facebook, Instagram,
 
 [Open PDF]({{ "/assets/documents/technical-writing/Social-Media-and-Online-Content-Analysis.pdf" | relative_url }}){: .btn .btn--primary target="_blank" rel="noopener"}
 [Download Word file]({{ "/assets/documents/technical-writing/Social-Media-and-Online-Content-Analysis.docx" | relative_url }}){: .btn .btn--inverse download=""}
-
-<div class="doc-pages" style="margin-top:2em;">
-<img src="{{ '/assets/images/technical-writing/social-media-content-analysis/page-01.jpg' | relative_url }}" alt="Social Media and Online Content Analysis, page 1 of 5" loading="lazy" style="display:block;width:100%;height:auto;margin:0 0 1.5em;background:#fff;border:1px solid #e3e7ef;border-radius:4px;box-shadow:0 2px 10px rgba(22,33,58,.10);">
-<img src="{{ '/assets/images/technical-writing/social-media-content-analysis/page-02.jpg' | relative_url }}" alt="Social Media and Online Content Analysis, page 2 of 5" loading="lazy" style="display:block;width:100%;height:auto;margin:0 0 1.5em;background:#fff;border:1px solid #e3e7ef;border-radius:4px;box-shadow:0 2px 10px rgba(22,33,58,.10);">
-<img src="{{ '/assets/images/technical-writing/social-media-content-analysis/page-03.jpg' | relative_url }}" alt="Social Media and Online Content Analysis, page 3 of 5" loading="lazy" style="display:block;width:100%;height:auto;margin:0 0 1.5em;background:#fff;border:1px solid #e3e7ef;border-radius:4px;box-shadow:0 2px 10px rgba(22,33,58,.10);">
-<img src="{{ '/assets/images/technical-writing/social-media-content-analysis/page-04.jpg' | relative_url }}" alt="Social Media and Online Content Analysis, page 4 of 5" loading="lazy" style="display:block;width:100%;height:auto;margin:0 0 1.5em;background:#fff;border:1px solid #e3e7ef;border-radius:4px;box-shadow:0 2px 10px rgba(22,33,58,.10);">
-<img src="{{ '/assets/images/technical-writing/social-media-content-analysis/page-05.jpg' | relative_url }}" alt="Social Media and Online Content Analysis, page 5 of 5" loading="lazy" style="display:block;width:100%;height:auto;margin:0 0 1.5em;background:#fff;border:1px solid #e3e7ef;border-radius:4px;box-shadow:0 2px 10px rgba(22,33,58,.10);">
-</div>
